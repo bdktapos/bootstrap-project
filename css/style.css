@@ -1,0 +1,10 @@
+.navbar-custom{
+    background-color: blueviolet;
+    color: white;
+}
+.navbar-custom a{
+    color: white;
+}
+.item_img_div{
+    display: flex;
+}
